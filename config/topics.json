@@ -1,0 +1,76 @@
+{
+  "directions": [
+    {
+      "key": "interpretability",
+      "label": "LLM 可解释性",
+      "queries": [
+        "mechanistic interpretability language model",
+        "circuit analysis transformer interpretability"
+      ],
+      "keywords": "interpretab|mechanistic|circuit|sparse autoencoder|sae|logit lens|probe|attribution|neuron",
+      "enabled": true
+    },
+    {
+      "key": "representation",
+      "label": "表征工程 / 激活引导",
+      "queries": [
+        "representation engineering language model",
+        "activation steering language model"
+      ],
+      "keywords": "representation|steer|shaping|concept (vector|ablation)|activation (patching|steering)|latent",
+      "enabled": true
+    },
+    {
+      "key": "jailbreak",
+      "label": "越狱与红队",
+      "queries": [
+        "jailbreak large language model",
+        "red teaming safety alignment llm"
+      ],
+      "keywords": "jailbreak|red team|adversarial prompt|safety alignment|refusal|harmful",
+      "enabled": true
+    },
+    {
+      "key": "hallucination",
+      "label": "幻觉检测与缓解",
+      "queries": [
+        "hallucination large language model detection",
+        "faithfulness hallucination benchmark llm"
+      ],
+      "keywords": "hallucin|faithful|factual|grounded|uncertainty",
+      "enabled": true
+    },
+    {
+      "key": "aigc_detection",
+      "label": "AIGC 检测",
+      "queries": [
+        "AI-generated text detection",
+        "machine-generated text detection benchmark"
+      ],
+      "keywords": "ai-generated|machine-generated|synthetic (text|media|image)|generated text|deepfake|detector|provenance",
+      "enabled": true
+    },
+    {
+      "key": "watermark",
+      "label": "LLM 水印",
+      "queries": [
+        "watermark large language model",
+        "watermarking ai-generated text robustness"
+      ],
+      "keywords": "watermark",
+      "enabled": true
+    },
+    {
+      "key": "agent_security",
+      "label": "智能体安全",
+      "queries": [
+        "agent security prompt injection",
+        "tool-using agent attack defense llm"
+      ],
+      "keywords": "prompt injection|agent[^.]{0,40}(security|attack|defen)|tool[^.]{0,40}(attack|poison|security|defen)|mcp|computer-use",
+      "enabled": true
+    }
+  ],
+  "candidates_per_query": 50,
+  "abs_fetch_limit": 45
+}

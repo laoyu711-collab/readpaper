@@ -1,0 +1,33 @@
+{
+  "daily_count": 5,
+  "target_stock": 50,
+  "low_watermark": 20,
+  "search_interval_days": 7,
+  "search_cooldown_hours": 24,
+  "initial_window_days": 90,
+  "arxiv_window_days": 90,
+  "overlap_days": 2,
+  "max_downloads_per_run": 60,
+  "auto_llm_calls_per_day": 15,
+  "llm_failure_cooldown_minutes": 30,
+  "institutions": [],
+  "conferences": [
+    "IEEE S&P",
+    "USENIX Security",
+    "ACM CCS",
+    "NDSS",
+    "ICLR",
+    "NeurIPS",
+    "ICML",
+    "ACL",
+    "EMNLP",
+    "NAACL",
+    "AAAI",
+    "IJCAI",
+    "CVPR",
+    "ICCV",
+    "ECCV"
+  ],
+  "prefer_conference": true,
+  "allow_no_pdf": true
+}

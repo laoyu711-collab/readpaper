@@ -1,0 +1,44 @@
+# local secrets / personal settings
+config.json
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+token.*
+
+# runtime and user data
+/cache/
+/data/*
+!/data/.gitkeep
+/papers/*
+!/papers/.gitkeep
+/summaries/*
+!/summaries/.gitkeep
+/chats/*
+!/chats/.gitkeep
+/digest/*
+!/digest/.gitkeep
+/backups/*
+!/backups/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/backgrounds/*
+!/backgrounds/.gitkeep
+
+# personalized preference file (use retrieval.example.json)
+/config/retrieval.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# editor/os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
