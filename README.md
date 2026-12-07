@@ -5,7 +5,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/<your-account>/readpaper.git
+git clone https://github.com/laoyu711-collab/readpaper.git
 cd readpaper
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
